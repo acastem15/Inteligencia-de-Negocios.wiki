@@ -5,7 +5,7 @@ A continuación, se presentan los enlaces a los tres entregables solicitados:
 
 3. Archivo con el conjunto de datos resultado de la fase de entendimiento y preparación de los datos: Esta en dos archivos según el nivel de detalle que se desee, ambos archivos en la carpeta DatosProcesados. En ambos archivos la columna 'tokens' representa los datos tras el procesamiento: 
 
-**resutladoProcesamiento.csv**: Review acompañado del token y algunas métricas sobre estas dos columnas-> Utilizado para construcción de tablero de Power BI
+**resultadoProcesamiento.csv**: Review acompañado del token y algunas métricas sobre estas dos columnas-> Utilizado para construcción de tablero de Power BI
 
 **resultadoProcesamientoSoloTokens.csv**: Tokens y clase asignada (solo los datos tras el procesamiento)
 
