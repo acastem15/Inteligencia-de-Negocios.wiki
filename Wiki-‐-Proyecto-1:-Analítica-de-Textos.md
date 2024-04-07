@@ -1,3 +1,0 @@
-### [[Entregables]]
-
-### [[Video]]
