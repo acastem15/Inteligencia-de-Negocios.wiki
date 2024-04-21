@@ -1,15 +1,15 @@
 # Etapa 1
 
-### [[Entregables]]
+### [[Entregables E1]]
 
-### [[Video]]
+### [[Video E1]]
 
-### [[Reuniones]]
+### [[Reuniones E1]]
 
 # Etapa 2
 
-### [[Entregables]]
+### [[Entregables E2]]
 
-### [[Video]]
+### [[Video E2]]
 
 ### [[Instrucciones de ejecución de la aplicación]]
