@@ -10,6 +10,6 @@
 
 ### [[Entregables E2]]
 
-### [[Video E2]]
+### [[Video E2]]: https://youtu.be/szMkAooxQRw
 
 ### [[Instrucciones de ejecución de la aplicación]]
