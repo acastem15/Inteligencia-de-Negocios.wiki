@@ -8,6 +8,8 @@
 
 # Etapa 2
 
-### [[Instrucciones de ejecución de la aplicación]]
+### [[Entregables]]
 
 ### [[Video]]
+
+### [[Instrucciones de ejecución de la aplicación]]
