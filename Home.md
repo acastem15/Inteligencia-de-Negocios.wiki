@@ -9,3 +9,5 @@
 # Etapa 2
 
 ### [[Instrucciones de ejecución de la aplicación]]
+
+### [[Video]]
